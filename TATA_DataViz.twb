@@ -1,0 +1,542 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20243.24.1010.1014                               -->
+<workbook original-version='18.1' source-build='2024.3.0 (20243.24.1010.1014)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Online Retail_Main (Online Retail Data Set)' inline='true' name='federated.09hwpsf19ovfjt0zrirr800x1fgy' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Online Retail Data Set' name='excel-direct.1cnttj610ol8rz171esjg1761ykx'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='/Users/brblove/Library/CloudStorage/OneDrive-Personal/University Life staff/IT Portfolio Projects/Projects/TATA_DataViz_JobSimulation/Online Retail Data Set.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1cnttj610ol8rz171esjg1761ykx' name='Online Retail_Main' table='[&apos;Online Retail_Main$&apos;]' type='table'>
+          <columns gridOrigin='A1:H10001:no:A1:H10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='InvoiceNo' ordinal='0' />
+            <column datatype='string' name='StockCode' ordinal='1' />
+            <column datatype='string' name='Description' ordinal='2' />
+            <column datatype='integer' name='Quantity' ordinal='3' />
+            <column datatype='datetime' name='InvoiceDate' ordinal='4' />
+            <column datatype='real' name='UnitPrice' ordinal='5' />
+            <column datatype='integer' name='CustomerID' ordinal='6' />
+            <column datatype='string' name='Country' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:H10001:no:A1:H10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InvoiceNo</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[InvoiceNo]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>InvoiceNo</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StockCode</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[StockCode]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>StockCode</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RGB_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Description</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Description]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>Description</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RGB_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Quantity]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>Quantity</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InvoiceDate</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[InvoiceDate]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>InvoiceDate</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>UnitPrice</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[UnitPrice]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>UnitPrice</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CustomerID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CustomerID]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>CustomerID</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Online Retail_Main]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RGB_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Revenue' datatype='real' name='[Calculation_355502907613732864]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Quantity] * [UnitPrice]' />
+      </column>
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Customer ID' datatype='integer' name='[CustomerID]' role='dimension' type='ordinal' />
+      <column caption='Invoice Date' datatype='datetime' name='[InvoiceDate]' role='dimension' type='ordinal' />
+      <column caption='Invoice No' datatype='integer' name='[InvoiceNo]' role='measure' type='quantitative' />
+      <column caption='Stock Code' datatype='string' name='[StockCode]' role='dimension' type='nominal' />
+      <column caption='Unit Price' datatype='real' name='[UnitPrice]' role='measure' type='quantitative' />
+      <column caption='Online Retail_Main' datatype='table' name='[__tableau_internal_object_id__].[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_GB' class='hyper' dbname='/var/folders/yq/g7ds7x7d6wxb4_5nkp19f6dm0000gn/T/tableau-temp/#TableauTemp_131z7pm1c8recj1f3c06f04khkq8.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/30/2025 11:06:58 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>InvoiceNo</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[InvoiceNo]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>InvoiceNo</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>46727</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>StockCode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[StockCode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>StockCode</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>11105</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RGB_S2' />
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Description</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Description]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Description</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>11324</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RGB_S2' />
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Quantity</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>479</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>InvoiceDate</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[InvoiceDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>InvoiceDate</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>46119</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>UnitPrice</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[UnitPrice]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>UnitPrice</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>799</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CustomerID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[CustomerID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CustomerID</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12673</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Online Retail_Main</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>48</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RGB_S2' />
+              <object-id>[Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Kingdom&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='Online Retail_Main' id='Online Retail!Main_BFA6D73F96F64ADFAB04FE597B019411'>
+            <properties context=''>
+              <relation connection='excel-direct.1cnttj610ol8rz171esjg1761ykx' name='Online Retail_Main' table='[&apos;Online Retail_Main$&apos;]' type='table'>
+                <columns gridOrigin='A1:H10001:no:A1:H10001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='InvoiceNo' ordinal='0' />
+                  <column datatype='string' name='StockCode' ordinal='1' />
+                  <column datatype='string' name='Description' ordinal='2' />
+                  <column datatype='integer' name='Quantity' ordinal='3' />
+                  <column datatype='datetime' name='InvoiceDate' ordinal='4' />
+                  <column datatype='real' name='UnitPrice' ordinal='5' />
+                  <column datatype='integer' name='CustomerID' ordinal='6' />
+                  <column datatype='string' name='Country' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Revenue in 2011</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Online Retail_Main (Online Retail Data Set)' name='federated.09hwpsf19ovfjt0zrirr800x1fgy' />
+          </datasources>
+          <datasource-dependencies datasource='federated.09hwpsf19ovfjt0zrirr800x1fgy'>
+            <column caption='Revenue' datatype='real' name='[Calculation_355502907613732864]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Quantity] * [UnitPrice]' />
+            </column>
+            <column caption='Invoice Date' datatype='datetime' name='[InvoiceDate]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Quantity]' role='measure' type='quantitative' />
+            <column caption='Unit Price' datatype='real' name='[UnitPrice]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_355502907613732864]' derivation='Sum' name='[sum:Calculation_355502907613732864:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[InvoiceDate]' derivation='Month-Trunc' name='[tmn:InvoiceDate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[InvoiceDate]' derivation='Year' name='[yr:InvoiceDate:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.09hwpsf19ovfjt0zrirr800x1fgy].[yr:InvoiceDate:ok]'>
+            <groupfilter function='member' level='[yr:InvoiceDate:ok]' member='2011' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.09hwpsf19ovfjt0zrirr800x1fgy].[yr:InvoiceDate:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.09hwpsf19ovfjt0zrirr800x1fgy].[sum:Calculation_355502907613732864:qk]</rows>
+        <cols>[federated.09hwpsf19ovfjt0zrirr800x1fgy].[tmn:InvoiceDate:qk]</cols>
+      </table>
+      <simple-id uuid='{53121750-4686-4423-A83C-971B5EC40976}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.09hwpsf19ovfjt0zrirr800x1fgy].[tmn:InvoiceDate:qk]</field>
+            <field>[federated.09hwpsf19ovfjt0zrirr800x1fgy].[yr:InvoiceDate:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2417DB80-BDAA-4E41-8B51-A9C02F8E7299}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
